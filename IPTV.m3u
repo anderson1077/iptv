@@ -14,7 +14,7 @@ https://twcprod-live.twc-tv.com/v1/manifest/b4d4d63a49309cc5140171fb2e92485c31be
 #EXTINF:-1 tvc-guide-placeholders=28800 tvg-logo="https://raw.githubusercontent.com/anderson1077/iptv/main/ChannelLogos/HappyHound.png" channel-number=9999,Little Hound Town Sun Deck
 https://video8.abckam.com/LiveApp/streams/happyhoundca-5.m3u8
 #EXTINF:-1 tvc-guide-placeholders=28800 tvg-logo="https://raw.githubusercontent.com/anderson1077/iptv/main/ChannelLogos/HappyHound.png" channel-number=10000,Little Hound Town
-https://video8.abckam.com/LiveApp/streams/happyhoundca-4.m3u8
+https://video8.abckam.com/secure/happyhoundca-4.stream/playlist.m3u8?securestreamstarttime=1796941779&securestreamendtime=1796947200&securestreamhash=oU_gD11IyWHMnL3z-BoEOC_GN4gJWkTUGa9YPLx8M8_hKGprISc2JqVHl0r67jUy5A-8EuXQBYdOfkyv2Bxhjg==
 #EXTINF:-1 tvg-ID="TBSWest.us" tvg-id="TBSWest.us" channel-number=125 tvc-guide-stationid=470377 status="online",TBS West
 https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_0_3564000.m3u8
 #EXTINF:-1 tvc-guide-placeholders=28800 tvg-logo="https://raw.githubusercontent.com/anderson1077/iptv/main/ChannelLogos/HappyHound.png" channel-number=9987,Big Hound Town Sun Deck
